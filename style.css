@@ -1254,3 +1254,143 @@ button {
         height: 118px;
     }
 }
+
+@media (max-width: 390px) {
+    /* inspiration */
+    .inspiration h1 {
+        font-size: 14px;
+    }
+
+    .inspiration-img {
+        gap: 10px;
+    }
+
+    .inspiration-img img:nth-child(1) {
+        width: 116px;
+        height: 137px;
+    }
+
+    .inspiration-img img:nth-child(2) {
+        width: 116px;
+        height: 137px;
+    }
+    .img3 img:last-child {
+        left: 45px;
+        width: 36px;
+        height: 74px;
+    }
+
+    /* Doctors */
+    .doctors-text {
+        margin-left: 5px;
+        width: 36%;
+        gap: 10px;
+    }
+
+    .doctors-text h1 {
+        font-size: 16px;
+    }
+
+    .doctors-text p {
+        font-size: 8px;
+    }
+
+    .doctors-btn {
+        font-size: 8px;
+    }
+
+    .doctors-img .circle {
+        width: 90px;
+        height: 90px;
+        top: 75px;
+        left: 90px;
+    }
+
+    .doctors-img img {
+        width: 162px;
+        height: 266px;
+    }
+
+    /* Products */
+    #products {
+        margin: 20px;
+        gap: 10px;
+    }
+
+    .products-list {
+        gap: 10px;
+    }
+
+    .products-card img {
+        width: 117px;
+        height: 155px;
+        border-radius: 5px;
+    }
+
+    .products-card p {
+        font-size: 18px;
+    }
+
+    /* Gallery */
+    .gallery-card img {
+        width: 117px;
+        height: 147px;
+    }
+
+    .gallery-card .card-text {
+        gap: 5px;
+    }
+
+    .gallery-card .card-text h1 {
+        font-size: 8px;
+    }
+
+    .gallery-card .card-text p {
+        font-size: 7px;
+    }
+
+    /* Contact */
+    .contact {
+        gap: 10px;
+    }
+    /* Footer */
+    .footer {
+        padding: 25px 10px;
+        justify-content: space-around;
+        gap: 5px;
+    }
+
+    .footer .footer-content {
+        min-width: 50%;
+    }
+
+    .footer .footer-content h1 {
+        font-size: 16px;
+    }
+
+    .footer .footer-content p {
+        min-width: 30%;
+        font-size: 8px;
+    }
+
+    .footer .footer-content a {
+        font-size: 16px;
+    }
+
+    .footer-ig {
+        gap: 10px;
+    }
+
+    .footer-ig a {
+        font-size: 16px;
+    }
+
+    .footer-ig .ig-img {
+        gap: 4px;
+    }
+
+    .footer-ig .ig-img img {
+        width: 90px;
+        height: 107px;
+    }
+}
